@@ -55,13 +55,13 @@ This project uses an authorized personal Windows environment. Sensitive account 
 ## Investigation Evidence
 
 ### Windows Security Logs
-![Windows Security Logs](screenshots/event-viewer-security.png)
+![Windows Security Logs](screenshots/event-viewer-security-redacted.png)
 
 ### Event ID Filter
-![Event ID Filter](screenshots/event-id-filter.png)
+![Event ID Filter](screenshots/event-id-filter-redacted.png)
 
 ### Successful Logon
-![Successful Logon](screenshots/successful-logon.png)
+![Successful Logon](screenshots/successful-logon-redacted.png)
 
 ### Failed Logon
-![Failed Logon](screenshots/failed-logon.png)
+![Failed Logon](screenshots/failed-logon-redacted.png)
