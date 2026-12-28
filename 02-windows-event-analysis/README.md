@@ -50,3 +50,18 @@ To be completed after the investigation.
 
 ## Disclaimer
 This project uses an authorized personal Windows environment. Sensitive account and system information will be excluded from published screenshots.
+
+
+## Investigation Evidence
+
+### Windows Security Logs
+![Windows Security Logs](screenshots/event-viewer-security.png)
+
+### Event ID Filter
+![Event ID Filter](screenshots/event-id-filter.png)
+
+### Successful Logon
+![Successful Logon](screenshots/successful-logon.png)
+
+### Failed Logon
+![Failed Logon](screenshots/failed-logon.png)
