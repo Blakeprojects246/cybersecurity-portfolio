@@ -69,3 +69,21 @@ This project uses a small fictional dataset and a basic detection threshold. It 
 ## Disclaimer
 
 This project was created for educational purposes using fictional security log data.
+
+
+## Development and Investigation Evidence
+
+### 1. Python Environment
+![Python Environment](screenshots/python-environment.png)
+
+### 2. Project Folder
+![Python Project Folder](screenshots/python-project-folder.png)
+
+### 3. Sample Security Log Data
+![Sample Log Data](screenshots/sample-log-data.png)
+
+### 4. Python Analyzer Script
+![Python Script](screenshots/python-script.png)
+
+### 5. Program Output
+![Program Output](screenshots/program-output.png)
