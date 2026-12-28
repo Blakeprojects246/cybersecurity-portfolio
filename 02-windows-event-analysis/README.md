@@ -64,4 +64,4 @@ This project uses an authorized personal Windows environment. Sensitive account 
 ![Successful Logon](screenshots/successful-logon-redacted.png)
 
 ### Successful Logoff
-![Successful Logoff](screenshots/successful-logoff-redacted.png)
+![Successful Logoff](screenshots/logoff-event-redacted.png)
