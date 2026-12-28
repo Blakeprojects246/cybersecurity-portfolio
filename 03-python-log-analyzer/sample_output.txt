@@ -1,0 +1,11 @@
+SECURITY LOG ANALYSIS
+---------------------
+Successful logins: 2
+Failed logins: 5
+
+Failed Attempts by IP:
+192.168.1.15: 4
+192.168.1.25: 1
+
+Investigation Summary
+Repeated failed logins detected from 192.168.1.15
