@@ -1,47 +1,71 @@
-# Python Security Log Analyzer
+# Project 3 — Python Security Log Analyzer
 
-## Project Overview
-This project involves developing a Python script that analyzes authentication log records and identifies repeated failed login attempts. The objective is to practice basic security automation, log processing, and identifying patterns that may warrant further investigation.
+## Overview
+
+This project demonstrates the use of Python to analyze structured authentication log data.
+
+The program reads a CSV file, counts successful and failed login attempts, groups failed attempts by source IP address, and identifies repeated failures using a configurable threshold.
 
 ## Objectives
-- Develop a Python-based log analysis tool.
-- Read and process CSV log files.
-- Identify failed authentication attempts.
-- Count repeated login failures by source IP address.
+
+- Read structured CSV log files.
+- Count successful authentication events.
+- Count failed authentication events.
+- Group failed attempts by source IP address.
+- Identify repeated failed login attempts.
 - Generate a basic investigation summary.
 
-## Tools & Technologies
+## Tools Used
+
 - Python
 - Visual Studio Code
 - CSV
-- Python Collections Module
+- Python csv module
+- Python collections.Counter
 
-## Methodology
-1. Installed Python and configured Visual Studio Code.
-2. Created a sample authentication log using fictional data.
-3. Developed a Python script to read the CSV file.
-4. Used Python to identify failed authentication events.
-5. Counted failed attempts by source IP address.
-6. Generated a summary highlighting repeated failures.
+## How It Works
 
-## Findings & Results
-To be completed after executing and testing the Python script.
+1. The program opens the sample CSV file.
+2. Each record is examined.
+3. Successful and failed logins are counted.
+4. Failed attempts are grouped by source IP address.
+5. Addresses with three or more failed attempts are identified.
+6. A summary is printed in the terminal.
 
-Investigation areas:
-- Total successful logins.
-- Total failed logins.
-- Source IP addresses with repeated failures.
-- Configurable failed-login thresholds.
+## Sample Results
+
+- Successful logins: 2
+- Failed logins: 5
+- Repeated failed attempts identified: 1 source IP address
+
+## Running the Program
+
+Open a terminal in the project directory and execute:
+
+`python log_analyzer.py`
+
+## Project Files
+
+- `log_analyzer.py` — Python analysis script.
+- `sample_logs.csv` — Fictional authentication records.
+- `sample_output.txt` — Example program output.
+- `findings.md` — Investigation findings.
+- `screenshots/` — Screenshots documenting development and execution.
 
 ## Skills Demonstrated
-- Python fundamentals.
-- CSV file processing.
-- Basic automation.
-- Security log analysis.
-- Identifying repeated authentication failures.
 
-## Lessons Learned
-To be completed after development and testing.
+- Python scripting.
+- CSV file processing.
+- Basic data analysis.
+- Authentication log review.
+- Counting and grouping events.
+- Rule-based identification of repeated failures.
+- Technical documentation.
+
+## Limitations
+
+This project uses a small fictional dataset and a basic detection threshold. It does not establish malicious activity or replace a full security monitoring solution.
 
 ## Disclaimer
-This project uses fictional authentication records created for educational purposes. No real user credentials or sensitive information are included.
+
+This project was created for educational purposes using fictional security log data.
