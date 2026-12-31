@@ -4,7 +4,7 @@ Cybersecurity & IT Portfolio
 
 Welcome to my cybersecurity and IT portfolio. This repository documents my hands-on learning, technical projects, and practical development in networking, system administration, and security operations.
 
-My background includes IT field service, hardware and software troubleshooting, point-of-sale system installations, networking fundamentals, and technical support. I am continuing to develop my cybersecurity skills through independent projects and practical lab exercises, with a focus on pursuing an SOC Analyst or cybersecurity support position.
+My background includes IT field service, hardware and software troubleshooting, point-of-sale system installations, networking fundamentals, and technical support. I am continuing to develop my cybersecurity skills through independent projects and practical lab exercises, with a focus on pursuing a cybersecurity support position.
 
 
 
